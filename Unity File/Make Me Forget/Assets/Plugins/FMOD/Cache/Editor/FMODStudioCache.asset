@@ -345,7 +345,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/MX.bank
   Name: MX
   StudioPath: bank:/MX
-  lastModified: 639307821920001202
+  lastModified: 639314796449795540
   FileSizes:
   - Name: Desktop
     Value: 5011616
@@ -605,7 +605,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/UI.bank
   Name: UI
   StudioPath: bank:/UI
-  lastModified: 639307821921099182
+  lastModified: 639314796450662780
   FileSizes:
   - Name: Desktop
     Value: 737888
@@ -996,7 +996,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639307821920122419
+  lastModified: 639314796449815518
   FileSizes:
   - Name: Desktop
     Value: 4750
@@ -1070,7 +1070,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/DX.bank
   Name: DX
   StudioPath: bank:/DX
-  lastModified: 639291306632637950
+  lastModified: 639314796449463337
   FileSizes:
   - Name: Desktop
     Value: 73216
@@ -1311,7 +1311,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1677977758873701624}
   cacheVersion: 131861
-  cacheTime: 639307821921099182
+  cacheTime: 639314796450662780
   SerializableEventsDict:
   - key: event:/DX/PC/Lona Talking
     index: 0
@@ -2011,7 +2011,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639307821920080837
+  lastModified: 639314796449805516
   FileSizes:
   - Name: Desktop
     Value: 6752
@@ -2814,7 +2814,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639307821920970975
+  lastModified: 639314796450622781
   FileSizes:
   - Name: Desktop
     Value: 12045312
