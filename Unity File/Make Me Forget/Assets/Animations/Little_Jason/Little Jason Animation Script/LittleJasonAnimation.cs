@@ -6,11 +6,18 @@ using FMODUnity;
 
 public class LittleJasonAnimation : MonoBehaviour
 {
+  public Transform live2DModel; 
+    [SerializeField] private Vector3 modelOffset = Vector3.zero;
+
+ [SerializeField] private float fallSpinSpeed = 360f; //counterclockwise, put - for clockwise, 0 = no spin
+    [SerializeField] private float fallMaxAngle = 0f; 
+  [SerializeField] private float spinBackSpeed = 720f;
+
     public Animator animator;
     [SerializeField] private float facingScale = 3f;
- [SerializeField]   private bool flipArt = false; // if he walks backwards
+ [SerializeField]   private bool flipArt = false; //if he walks backwards
 
- [SerializeField] private bool walkWhenMoved =true;
+ [SerializeField] private bool walkWhenMoved =true; //plays walk  turns
     [SerializeField] private float walkThreshold = 0.05f;
 
  public DialogueRunner dialogueRunner;
@@ -32,9 +39,13 @@ public int[] noteScale = { 0, 2, 4,7, 9, 12 };
     private int lastVisibleLetters = 0;
     private int lettersSinceNote= 0;
     private int lastNote = -1;
+  private float fallAngle = 0f;
+    private Quaternion baseRotation;
 
     private void Awake()
     {
+        if (animator == null && live2DModel != null)
+            animator = live2DModel.GetComponent<Animator>();
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
 
@@ -44,8 +55,57 @@ public int[] noteScale = { 0, 2, 4,7, 9, 12 };
         }
 
         lastPosition = transform.position;
+
+        Transform t = live2DModel != null ? live2DModel : transform;
+         baseRotation = t.localRotation;
     }
 
+
+    // shows/hides with jason
+    private void OnEnable()
+    {
+        if (live2DModel != null) {
+           live2DModel.gameObject.SetActive(true);
+            FollowJason();
+        }
+    }
+
+  private void OnDisable()
+    {
+        if (live2DModel != null) live2DModel.gameObject.SetActive(false);
+    }
+
+    // sticks to jason
+    private void LateUpdate()
+    {
+         FollowJason();
+        FallSpin();
+    }
+
+    // spins while falling straightens back after
+    private void FallSpin()
+    {
+        Transform t = live2DModel != null ? live2DModel : transform;
+
+        if (isFalling) {
+            fallAngle += fallSpinSpeed * Time.deltaTime;
+            if (fallMaxAngle > 0f) fallAngle = Mathf.Clamp(fallAngle, -fallMaxAngle, fallMaxAngle);
+             fallAngle = Mathf.DeltaAngle(0f, fallAngle);
+        }
+        else if (fallAngle != 0f)
+        {
+            fallAngle = Mathf.MoveTowards(fallAngle, 0f, spinBackSpeed * Time.deltaTime);
+        }
+        else return;
+
+        t.localRotation = baseRotation * Quaternion.Euler(0f, 0f, fallAngle);
+    }
+
+    private void FollowJason()
+    {
+        if (live2DModel == null) return;
+        live2DModel.position = transform.position + modelOffset;
+    }
 
     private void Update()
     {
@@ -191,10 +251,12 @@ public int[] noteScale = { 0, 2, 4,7, 9, 12 };
     {
         int artFlip = flipArt ? -1 : 1;
 
-        transform.localScale = new Vector3(
+        Transform target = live2DModel != null ? live2DModel : transform;
+
+        target.localScale = new Vector3(
             facingScale * currentDirection * artFlip,
-            transform.localScale.y,
-                transform.localScale.z
+            target.localScale.y,
+                target.localScale.z
         );
     }
 }

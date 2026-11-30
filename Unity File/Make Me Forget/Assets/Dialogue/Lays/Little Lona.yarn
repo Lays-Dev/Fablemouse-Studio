@@ -1,7 +1,7 @@
 ﻿title: Little_Lona
 ---
 <<start_counting>>
-
+ 
 Jason: You wont find me this time, Lona!
 Narrator: Little Lona stands beneath these ethereal trees, her eyes closed, her hands covering them for extra measure.
 Little Lona: 10... 9... 8... 7... 6...
@@ -10,7 +10,7 @@ Narrator: Her best friend Jason rushes off to hide.
 Little Lona: 5... 4... 3... 2... 1! 
 Little Lona: Ready or not, here I come!
 Narrator: Little Lona opens her eyes and begins to search for Jason.
-
+ 
 <<stop_counting>>
 ===
 title: Baby_Birds
@@ -80,10 +80,12 @@ Jason: Hey! Stop that!
 ===
 title: Jason_Fall
 ---
+<<jason_fall Jason true>>
 Jason: WHOA—!
 ===
 title: Jason_Found
 ---
+<<jason_fall Jason false>>
 Lona: Ha!
 Lona: You should really pick better hiding spots.
 Jason: Man. I really thought that was a good spot.
@@ -96,6 +98,7 @@ Jason: …
 Lona: …
 Lona: Okay my turn!
 Jason: Okay, no more thorny bushes.
+<<jason_count Jason true>>
 <<show JasonCountZone>>
 ===
 title: Forest_Trip
