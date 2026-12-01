@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+using FMODUnity;
 
 public class GreenBugDrag : MonoBehaviour,
     IBeginDragHandler, IDragHandler, IEndDragHandler
@@ -10,17 +11,19 @@ public class GreenBugDrag : MonoBehaviour,
     // Store the bug's starting position.
     private Vector2 startPosition;
 
-    // Assign the bird GameObject in the Inspector.
     public GameObject bird;
     public GameObject heldItemCanvas;
     public GameObject dialogueImage;
     public GameObject birdsHungry;
     public GameObject birdsFlight;
 
-    [SerializeField ]public static bool birdsFed = false;
+    [SerializeField] public static bool birdsFed = false;
 
     [Header("Bird Flight")]
     public BirdFlight[] birdsToFly;
+
+    [Header("Audio Settings")]
+    [SerializeField] private EventReference _dragBugSound;
 
     private void Awake()
     {
@@ -34,14 +37,19 @@ public class GreenBugDrag : MonoBehaviour,
     public void OnBeginDrag(PointerEventData eventData)
     {
         Debug.Log("Started dragging the bug!");
+
+        // Play the dragging SFX once when dragging begins.
+        if (!_dragBugSound.IsNull)
+        {
+            RuntimeManager.PlayOneShot(_dragBugSound);
+        }
     }
 
     public void OnDrag(PointerEventData eventData)
     {
         if (canvas != null)
         {
-            rectTransform.anchoredPosition +=
-                eventData.delta / canvas.scaleFactor;
+            rectTransform.anchoredPosition += eventData.delta / canvas.scaleFactor;
         }
     }
 
@@ -51,6 +59,7 @@ public class GreenBugDrag : MonoBehaviour,
         if (IsOverBird())
         {
             Debug.Log("Bug fed to the birds!");
+
             dialogueImage.gameObject.SetActive(false);
             birdsHungry.gameObject.SetActive(false);
             birdsFlight.gameObject.SetActive(true);
@@ -68,14 +77,11 @@ public class GreenBugDrag : MonoBehaviour,
 
             // Hide the bug after feeding.
             heldItemCanvas.gameObject.SetActive(false);
-
-
         }
         else
         {
             // Return the bug to its starting position.
             rectTransform.anchoredPosition = startPosition;
-
             Debug.Log("Bug returned to starting position.");
         }
     }
@@ -88,7 +94,6 @@ public class GreenBugDrag : MonoBehaviour,
         if (!wasFed)
             return;
 
-        // Restore the objects changed when the bird was fed.
         if (dialogueImage != null)
             dialogueImage.SetActive(false);
 
@@ -115,9 +120,7 @@ public class GreenBugDrag : MonoBehaviour,
             // Check whether the bug overlaps the bird's UI rectangle.
             return RectTransformUtility.RectangleContainsScreenPoint(
                 birdRect,
-                RectTransformUtility.WorldToScreenPoint(
-                    canvas.worldCamera,
-                    rectTransform.position),
+                RectTransformUtility.WorldToScreenPoint(canvas.worldCamera, rectTransform.position),
                 canvas.renderMode == RenderMode.ScreenSpaceOverlay
                     ? null
                     : canvas.worldCamera
@@ -132,7 +135,6 @@ public class GreenBugDrag : MonoBehaviour,
             Vector2 bugPosition = rectTransform.position;
             return birdCollider.OverlapPoint(bugPosition);
         }
-
         return false;
     }
 }
