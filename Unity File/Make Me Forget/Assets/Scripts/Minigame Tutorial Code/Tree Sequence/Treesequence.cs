@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
+using FMODUnity;
 
 public class TreeSequence : MonoBehaviour
 {
@@ -37,6 +38,11 @@ public class TreeSequence : MonoBehaviour
     public bool wiggleTree = true;
     public float wiggleAmount = 0.1f;
 
+    [Header("Audio Settings")]
+    [SerializeField] private EventReference _branchHitSound;
+    [SerializeField] private EventReference _treeShakingSound;
+    [SerializeField] private EventReference _groundImpactSound;
+
     private int hits = 0;
     private bool birdsShown = false;
     private bool jasonFalling = false;
@@ -49,19 +55,20 @@ public class TreeSequence : MonoBehaviour
     public bool BirdsShown => birdsShown;
     public bool IsJasonFalling => jasonFalling;
 
-    public void RestoreTreeState(int savedHits, bool savedBirdsShown, bool savedJasonFalling)
+    public void RestoreTreeState(
+        int savedHits,
+        bool savedBirdsShown,
+        bool savedJasonFalling)
     {
-        // Restore the internal puzzle progress.
         hits = Mathf.Clamp(savedHits, 0, hitsNeeded);
         birdsShown = savedBirdsShown;
         jasonFalling = savedJasonFalling;
 
-        // Prevent the tree from continuing an old wiggle animation.
         wiggleTimer = 0f;
         transform.position = treeStartPosition;
 
-        // Avoid treating the first frame after loading as a new branch pickup.
-        wasHoldingLastFrame = branchPickup != null && branchPickup.IsHoldingBranch();
+        wasHoldingLastFrame =
+            branchPickup != null && branchPickup.IsHoldingBranch();
 
         // Feeding the birds permanently disables this interaction.
         if (birdsShown && feedingMiniGame != null)
@@ -91,20 +98,25 @@ public class TreeSequence : MonoBehaviour
     private void Update()
     {
         // birbs got fed!! show jason n the bird
-        // (birdsFed lives in GreenBugDrag btw)
         if (GreenBugDrag.birdsFed == true && !birdsShown)
         {
             if (jason != null) jason.SetActive(true);
             if (bird != null) bird.SetActive(true);
             birdsShown = true;
 
-            // feeding mini game is done, no more E-ing back into it
+            // Feeding minigame is done.
             if (feedingMiniGame != null)
             {
                 feedingMiniGame.enabled = false;
-                foreach (var c in feedingMiniGame.GetComponents<Collider>()) c.enabled = false;
-                foreach (var c in feedingMiniGame.GetComponents<Collider2D>()) c.enabled = false;
-                if (feedingMiniGame.interactPrompt != null) feedingMiniGame.interactPrompt.SetActive(false);
+
+                foreach (var c in feedingMiniGame.GetComponents<Collider>())
+                    c.enabled = false;
+
+                foreach (var c in feedingMiniGame.GetComponents<Collider2D>())
+                    c.enabled = false;
+
+                if (feedingMiniGame.interactPrompt != null)
+                    feedingMiniGame.interactPrompt.SetActive(false);
             }
         }
 
@@ -117,7 +129,6 @@ public class TreeSequence : MonoBehaviour
                 birdFlySpeed * Time.deltaTime
             );
 
-            // poof, bird's gone
             if (bird.transform.position == birdFlyToPoint.position)
             {
                 bird.SetActive(false);
@@ -133,10 +144,21 @@ public class TreeSequence : MonoBehaviour
                 jasonFallSpeed * Time.deltaTime
             );
 
-            // jason hit the ground, area's unlocked yayy
+            // Jason hits the ground.
             if (jason.transform.position == jasonLandPoint.position)
             {
-                if (areaBlocker != null) areaBlocker.SetActive(false);
+                // Play ground impact SFX.
+                if (!_groundImpactSound.IsNull)
+                {
+                    RuntimeManager.PlayOneShot(
+                        _groundImpactSound,
+                        jason.transform.position
+                    );
+                }
+
+                if (areaBlocker != null)
+                    areaBlocker.SetActive(false);
+
                 jasonFalling = false;
                 onJasonLanded.Invoke();
             }
@@ -146,23 +168,34 @@ public class TreeSequence : MonoBehaviour
         if (wiggleTimer > 0f)
         {
             wiggleTimer -= Time.deltaTime;
-            float offset = Mathf.Sin(wiggleTimer * 80f) * wiggleAmount;
-            transform.position = treeStartPosition + new Vector3(offset, 0f, 0f);
 
-            if (wiggleTimer <= 0f) transform.position = treeStartPosition;
+            float offset =
+                Mathf.Sin(wiggleTimer * 80f) * wiggleAmount;
+
+            transform.position =
+                treeStartPosition + new Vector3(offset, 0f, 0f);
+
+            if (wiggleTimer <= 0f)
+                transform.position = treeStartPosition;
         }
 
         // lona needs le branch first
-        // (the E press that picks it up doesn't count as a bonk, sneaky)
-        bool holding = branchPickup != null && branchPickup.IsHoldingBranch();
-        bool canHit = holding && wasHoldingLastFrame && hits < hitsNeeded;
+        bool holding =
+            branchPickup != null && branchPickup.IsHoldingBranch();
+
+        bool canHit =
+            holding && wasHoldingLastFrame && hits < hitsNeeded;
+
         wasHoldingLastFrame = holding;
 
         if (!canHit || player == null)
             return;
 
         // is lona close enough to the tree
-        float distance = Vector2.Distance(player.position, transform.position);
+        float distance = Vector2.Distance(
+            player.position,
+            transform.position
+        );
 
         // press E to bonk
         if (distance <= hitDistance &&
@@ -176,11 +209,30 @@ public class TreeSequence : MonoBehaviour
     // bonk
     private void HitTree()
     {
+        // Play swing and hit SFX.
+        if (!_branchHitSound.IsNull)
+        {
+            RuntimeManager.PlayOneShot(
+                _branchHitSound, transform.position
+            );
+        }
+
         hits++;
         Debug.Log("bonk! " + hits + "/" + hitsNeeded);
         onTreeHit.Invoke();
 
-        if (wiggleTree) wiggleTimer = 0.25f;
+        if (wiggleTree)
+        {
+            wiggleTimer = 0.25f;
+
+            // Play tree shaking SFX.
+            if (!_treeShakingSound.IsNull)
+            {
+                RuntimeManager.PlayOneShot(
+                    _treeShakingSound, transform.position
+                );
+            }
+        }
 
         // third bonk, jason's going down
         if (hits >= hitsNeeded)

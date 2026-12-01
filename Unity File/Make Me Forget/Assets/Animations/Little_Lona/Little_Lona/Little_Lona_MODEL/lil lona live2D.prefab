@@ -3783,6 +3783,21 @@ MonoBehaviour:
   _jumpHeight: 5
   _jumpCooldown: 1
   _maxSlopeAngle: 45
+  _jumpSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  _walkSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  _footstepInterval: 0.4
 --- !u!114 &2800148412425362421
 MonoBehaviour:
   m_ObjectHideFlags: 0
