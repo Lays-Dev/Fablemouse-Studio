@@ -26,7 +26,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 132000
+  Length: 132031
 --- !u!114 &-8335601264188808143
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -345,10 +345,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/MX.bank
   Name: MX
   StudioPath: bank:/MX
-  lastModified: 639301650718825713
+  lastModified: 639318060368728322
   FileSizes:
   - Name: Desktop
-    Value: 5011616
+    Value: 6018208
   Exists: 1
 --- !u!114 &-5753558341070218264
 MonoBehaviour:
@@ -404,34 +404,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-5576340205619727643
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/Player/Talking
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/Player/Talking
-  Guid:
-    Data1: -1407076211
-    Data2: 1162882585
-    Data3: 989564336
-    Data4: -1276567718
-  Banks:
-  - {fileID: 9075975263135400520}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters:
-  - {fileID: -984372755856829939}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 800
 --- !u!114 &-5398274541950428160
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -454,6 +426,30 @@ MonoBehaviour:
     data2: 2548027537
   Type: 0
   IsGlobal: 1
+  Labels: []
+  Exists: 1
+--- !u!114 &-5220623606443243617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Lona Talking AC/Intensity
+  m_EditorClassIdentifier: 
+  Name: Intensity
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 1
+  ID:
+    data1: 2723243440
+    data2: 1420114338
+  Type: 0
+  IsGlobal: 0
   Labels: []
   Exists: 1
 --- !u!114 &-4958784066656508778
@@ -605,7 +601,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/UI.bank
   Name: UI
   StudioPath: bank:/UI
-  lastModified: 639301650719673187
+  lastModified: 639307821921099182
   FileSizes:
   - Name: Desktop
     Value: 737888
@@ -996,10 +992,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639311480548596491
+  lastModified: 639318060368861440
   FileSizes:
   - Name: Desktop
-    Value: 4750
+    Value: 4856
   Exists: 1
 --- !u!114 &-1591416996186504732
 MonoBehaviour:
@@ -1070,34 +1066,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/DX.bank
   Name: DX
   StudioPath: bank:/DX
-  lastModified: 639311399209970528
+  lastModified: 639318060368370012
   FileSizes:
   - Name: Desktop
-    Value: 73216
-  Exists: 1
---- !u!114 &-984372755856829939
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/Talking/roomSize
-  m_EditorClassIdentifier: 
-  Name: roomSize
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 0
-  ID:
-    data1: 2885259439
-    data2: 2548027537
-  Type: 0
-  IsGlobal: 1
-  Labels: []
+    Value: 96928
   Exists: 1
 --- !u!114 &-964243594239254545
 MonoBehaviour:
@@ -1174,6 +1146,39 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &-423938425650906460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/DX/PC/Lona Talking AC
+  m_EditorClassIdentifier: 
+  Path: event:/DX/PC/Lona Talking AC
+  Guid:
+    Data1: 1457545034
+    Data2: 1195460763
+    Data3: -853107012
+    Data4: 242454382
+  Banks:
+  - {fileID: -1002388109882158500}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 1656901697932612969}
+  - {fileID: 8884387050760322116}
+  - {fileID: -5220623606443243617}
+  - {fileID: 4783654265787394940}
+  - {fileID: 6803987585648824536}
+  - {fileID: -31165512959318635}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 199
 --- !u!114 &-274617122066286755
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1228,6 +1233,36 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-31165512959318635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Lona Talking AC/Vowel AC
+  m_EditorClassIdentifier: 
+  Name: Vowel AC
+  StudioPath: 
+  Min: 0
+  Max: 5
+  Default: 0
+  ID:
+    data1: 2810681562
+    data2: 181258961
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Neutral
+  - A
+  - E
+  - I
+  - O
+  - U
+  Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1273,7 +1308,6 @@ MonoBehaviour:
   - {fileID: -8131462189118970100}
   - {fileID: -8335601264188808143}
   - {fileID: -4958784066656508778}
-  - {fileID: -5576340205619727643}
   - {fileID: 5414480727791474873}
   - {fileID: -3866275919393807816}
   - {fileID: -211042766776209186}
@@ -1303,6 +1337,8 @@ MonoBehaviour:
   - {fileID: 840598629499447713}
   - {fileID: -4166526926571924959}
   - {fileID: 4104644337405330021}
+  - {fileID: -423938425650906460}
+  - {fileID: 6741769083817350849}
   EditorParameters:
   - {fileID: -6271384713201620439}
   - {fileID: -964243594239254545}
@@ -1311,7 +1347,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1677977758873701624}
   cacheVersion: 131861
-  cacheTime: 639311480548596491
+  cacheTime: 639318060369746729
   SerializableEventsDict:
   - key: event:/DX/PC/Lona Talking
     index: 0
@@ -1363,66 +1399,68 @@ MonoBehaviour:
     index: 23
   - key: event:/SFX/Mechanics/Fish eggs/Hatching/Click 1
     index: 24
-  - key: event:/SFX/Player/Talking
-    index: 25
   - key: event:/AMB/Globals/Forest night AMB
-    index: 26
+    index: 25
   - key: event:/AMB/Globals/Heavy winds Forest
-    index: 27
+    index: 26
   - key: event:/SFX/Mechanics/Fish eggs/Chirp FB
-    index: 28
+    index: 27
   - key: event:/SFX/Mechanics/Branches/Move branches loop
-    index: 29
+    index: 28
   - key: event:/SFX/Mechanics/Bugs/Stone lift
-    index: 30
+    index: 29
   - key: event:/AMB/Globals/Forest wind and birds AMB
-    index: 31
+    index: 30
   - key: event:/SFX/Mechanics/Pumpkin/Retry
-    index: 32
+    index: 31
   - key: event:/SFX/Player/FootstepsP
-    index: 33
+    index: 32
   - key: event:/SFX/ENV/Car/Outside/OCar EngineLoop
-    index: 34
+    index: 33
   - key: event:/SFX/Mechanics/Branches/Move branches
-    index: 35
+    index: 34
   - key: event:/SFX/Mechanics/Fish eggs/Hungry FB
-    index: 36
+    index: 35
   - key: event:/SFX/ENV/Car/Inside/ICDoor Close
-    index: 37
+    index: 36
   - key: event:/SFX/Mechanics/Dialog Bubble
-    index: 38
+    index: 37
   - key: event:/SFX/ENV/Car/Inside/ICar Stop
-    index: 39
+    index: 38
   - key: event:/SFX/ENV/Car/Outside/OCDoor Open
-    index: 40
+    index: 39
   - key: event:/SFX/Mechanics/Bugs/Splat
-    index: 41
+    index: 40
   - key: event:/SFX/Mechanics/Puzzle/Puzzle start
-    index: 42
+    index: 41
   - key: event:/SFX/NPC/Movment/LandNPC
-    index: 43
+    index: 42
   - key: event:/SFX/ENV/Car/Inside/ICDoor Open
-    index: 44
+    index: 43
   - key: event:/SFX/ENV/Metal Gate
-    index: 45
+    index: 44
   - key: event:/AMB/Globals/Forest AMB
-    index: 46
+    index: 45
   - key: event:/SFX/Mechanics/Bugs/Bugs crawling loop
-    index: 47
+    index: 46
   - key: event:/SFX/ENV/Car/Inside/ICar Start
-    index: 48
+    index: 47
   - key: event:/SFX/Player/LandP
-    index: 49
+    index: 48
   - key: event:/SFX/ENV/Car/Inside/ICar EngineLoop
-    index: 50
+    index: 49
   - key: event:/SFX/Mechanics/Pumpkin/Shave
-    index: 51
+    index: 50
   - key: event:/UI/Front end/select/Young/UI Forward
-    index: 52
+    index: 51
   - key: event:/UI/Front end/select/Young/UI Select
-    index: 53
+    index: 52
   - key: event:/UI/Front end/select/Young/UI Back
+    index: 53
+  - key: event:/DX/PC/Lona Talking AC
     index: 54
+  - key: event:/MX/Exploration/Forest BGM
+    index: 55
 --- !u!114 &390353217541192869
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1668,6 +1706,30 @@ MonoBehaviour:
   Labels:
   - Loop
   - End
+  Exists: 1
+--- !u!114 &1656901697932612969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Lona Talking AC/Vowel
+  m_EditorClassIdentifier: 
+  Name: Vowel
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0.5
+  ID:
+    data1: 3565018024
+    data2: 2386496228
+  Type: 0
+  IsGlobal: 0
+  Labels: []
   Exists: 1
 --- !u!114 &1707756698690086597
 MonoBehaviour:
@@ -2011,10 +2073,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639311480548596491
+  lastModified: 639318060368743362
   FileSizes:
   - Name: Desktop
-    Value: 6752
+    Value: 7048
   Exists: 1
 --- !u!114 &3289533716004978989
 MonoBehaviour:
@@ -2245,6 +2307,32 @@ MonoBehaviour:
   Type: 0
   IsGlobal: 0
   Labels: []
+  Exists: 1
+--- !u!114 &4783654265787394940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Lona Talking AC/characterAge
+  m_EditorClassIdentifier: 
+  Name: characterAge
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1297164552
+    data2: 664545430
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Old
+  - Young
   Exists: 1
 --- !u!114 &5029759612763518027
 MonoBehaviour:
@@ -2581,6 +2669,57 @@ MonoBehaviour:
   IsGlobal: 1
   Labels: []
   Exists: 1
+--- !u!114 &6741769083817350849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MX/Exploration/Forest BGM
+  m_EditorClassIdentifier: 
+  Path: event:/MX/Exploration/Forest BGM
+  Guid:
+    Data1: -377777075
+    Data2: 1169847269
+    Data3: -160829253
+    Data4: -1053233818
+  Banks:
+  - {fileID: -5959570860246207906}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 192000
+--- !u!114 &6803987585648824536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Lona Talking AC/roomSize
+  m_EditorClassIdentifier: 
+  Name: roomSize
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 2885259439
+    data2: 2548027537
+  Type: 0
+  IsGlobal: 1
+  Labels: []
+  Exists: 1
 --- !u!114 &6804831875839879372
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2720,6 +2859,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 250
+--- !u!114 &8884387050760322116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Lona Talking AC/Pitch
+  m_EditorClassIdentifier: 
+  Name: Pitch
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0.5
+  ID:
+    data1: 3071614846
+    data2: 2746791122
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &8912215709960934615
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2814,8 +2977,8 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639301650719642975
+  lastModified: 639318060369746729
   FileSizes:
   - Name: Desktop
-    Value: 12045312
+    Value: 11992928
   Exists: 1
