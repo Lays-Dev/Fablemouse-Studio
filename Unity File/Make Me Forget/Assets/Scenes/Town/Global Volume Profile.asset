@@ -93,7 +93,7 @@ MonoBehaviour:
     m_Value: 1
   gaussianStart:
     m_OverrideState: 1
-    m_Value: 30.6
+    m_Value: 50
   gaussianEnd:
     m_OverrideState: 1
     m_Value: 158.8
