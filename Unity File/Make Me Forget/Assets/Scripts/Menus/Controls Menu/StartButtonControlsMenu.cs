@@ -10,6 +10,7 @@ public class StartButtonControlsMenu : MonoBehaviour
     [SerializeField] private string tutoralSceneName = "Tutorial";
     [SerializeField] private string mainMenuSceneName = "Main Menu";
     [SerializeField] private string townSceneName = "Town";
+    [SerializeField] private string cutsceneSceneName = "Cutscene Entering Town";
 
 
     // Naming the method something obvious.
@@ -26,6 +27,11 @@ public class StartButtonControlsMenu : MonoBehaviour
     public void StartTownLevel()
     {
         SceneManager.LoadScene(townSceneName);
+    }
+
+    public void StartCutsceneLevel()
+    {
+        SceneManager.LoadScene(cutsceneSceneName);
     }
 
 }
