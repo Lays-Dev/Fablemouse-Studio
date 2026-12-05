@@ -127,6 +127,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{1c306f18-d217-4572-8a70-7269e00ed69b}">
+		<property name="volume">
+			<value>6</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{9a6361d3-a9f7-4aa4-95c5-6b089c213139}</destination>
 		</relationship>
@@ -157,7 +160,6 @@
 		<property name="length">
 			<value>0.80000000000000004</value>
 		</property>
-		<property name="name" />
 		<property name="volume">
 			<value>5</value>
 		</property>
@@ -628,9 +630,9 @@
 		</relationship>
 		<relationship name="automationPoints">
 			<destination>{e8a58296-7865-4410-903a-92c81e4a9b7c}</destination>
-			<destination>{d4f171ba-8786-4065-94ef-e3d4abbadaad}</destination>
 			<destination>{7899092a-edfa-44d3-8900-312167d51875}</destination>
 			<destination>{0b2b5e75-bb57-46cd-af90-3aafb2421b55}</destination>
+			<destination>{0ccdeaf3-9f29-4b7b-ad01-d7f272e0177f}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{0773ddb9-00cf-4b55-a393-59afb0211bfa}" />
@@ -671,7 +673,7 @@
 			<value>0</value>
 		</property>
 		<property name="value">
-			<value>3.81469727e-06</value>
+			<value>0</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{8d8059db-1480-40b1-9bf9-1795c6c4f81c}">
@@ -706,14 +708,6 @@
 			<value>-80</value>
 		</property>
 	</object>
-	<object class="AutomationPoint" id="{d4f171ba-8786-4065-94ef-e3d4abbadaad}">
-		<property name="position">
-			<value>1</value>
-		</property>
-		<property name="value">
-			<value>-2</value>
-		</property>
-	</object>
 	<object class="AutomationPoint" id="{7899092a-edfa-44d3-8900-312167d51875}">
 		<property name="position">
 			<value>2</value>
@@ -728,6 +722,14 @@
 		</property>
 		<property name="value">
 			<value>-80</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{0ccdeaf3-9f29-4b7b-ad01-d7f272e0177f}">
+		<property name="position">
+			<value>1</value>
+		</property>
+		<property name="value">
+			<value>0</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{96e29efa-0fe3-4020-928b-da084001814e}">

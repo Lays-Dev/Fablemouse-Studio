@@ -3,7 +3,6 @@
 {6562abd7-a638-425d-9ee5-d092c2207155} bank:/Master
 {fd7f8b03-d743-0e1f-18ac-5a6c33d377cd} bank:/Master.strings
 {4e8d7bf5-a359-4b70-b9d6-4fc78c9b3c5a} bank:/SFX
-{1b441f71-06b8-401b-840c-9e05724a0e79} bank:/UI
 {bc0f60e3-2bdb-4155-9e4c-fa21b515df0e} bus:/
 {e50d1df2-4039-49f4-b2f9-95092feafa03} bus:/DX
 {a011fd17-2914-46b7-a04b-c89fa94cd8ab} bus:/DX/MC
@@ -29,6 +28,7 @@
 {358a14b1-ae97-4d80-a9c1-d46a175e40d3} event:/DX/NPC/Jason Talking
 {96074788-6119-47b3-a648-ae600f228200} event:/DX/PC/Lona Talking
 {56e05f4a-489b-4741-bc9e-26cd6e8f730e} event:/DX/PC/Lona Talking AC
+{e97b944d-73e5-45ba-bbf0-69f666ed38c1} event:/MX/Exploration/Forest BGM
 {50f45498-9fed-43b7-9c8a-9180e3e03d86} event:/MX/Exploration/Tutorial BGM
 {58a5dbfc-aaf7-43c1-900f-7693716b3230} event:/MX/Story/Westwood Welcome
 {bcfaf443-2b11-441b-aeef-ed3912179b95} event:/MX/System/Main Menu
@@ -61,9 +61,6 @@
 {4f70327f-cb9e-4887-9110-ed459d5bc2ee} event:/SFX/Mechanics/Pumpkin/Carving
 {8a6ca399-e433-4b8b-8bdf-8392af1714b6} event:/SFX/Mechanics/Pumpkin/Retry
 {998327fe-6d7f-46df-9e30-91952e1bcee2} event:/SFX/Mechanics/Pumpkin/Shave
-{a38b83cf-3718-4f55-abdf-df671110d3f4} event:/SFX/Mechanics/Puzzle/Puzzle Start
-{23a7211d-9f94-4c0b-951b-8502728af173} event:/SFX/Mechanics/Puzzle/Puzzle select
-{e1117f1c-73b6-491a-aa94-2bff9cfda58a} event:/SFX/Mechanics/Puzzle/Puzzle win
 {e2e1b87e-38f9-4304-b06c-37dc5a0d8cce} event:/SFX/NPC/Jason/YJason Talking
 {ce1c1a28-6836-4b39-9bd8-2e30aca30699} event:/SFX/NPC/Movment/FootstepsNpc
 {2e772e12-0272-48bb-82f6-c36c3807c7b9} event:/SFX/NPC/Movment/JumpNPC
@@ -71,11 +68,13 @@
 {7c08769c-9ea0-45c4-b8e7-20214979d13b} event:/SFX/Player/FootstepsP
 {c8c1c47d-beaf-410b-a9eb-9d33933f4a5f} event:/SFX/Player/JumpP
 {0cc227fd-febd-4227-8712-39f46a27efd1} event:/SFX/Player/LandP
-{ac21b88d-2e19-4550-b08d-fb3a5a1fe9b3} event:/SFX/Player/Talking
 {a7b1db4b-8f4a-49a2-ac07-491c7ad59341} event:/SFX/Player/Yell
 {9a707db4-8f4d-47d4-98e3-f0c18984cf9a} event:/UI/Front end/select/Young/UI Back
 {36e4f21f-63e1-4af7-8741-1d609b808611} event:/UI/Front end/select/Young/UI Forward
 {474d599d-4703-401a-b3c5-0753487b69fb} event:/UI/Front end/select/Young/UI Select
+{a38b83cf-3718-4f55-abdf-df671110d3f4} event:/UI/Puzzle/Puzzle Start
+{23a7211d-9f94-4c0b-951b-8502728af173} event:/UI/Puzzle/Puzzle select
+{e1117f1c-73b6-491a-aa94-2bff9cfda58a} event:/UI/Puzzle/Puzzle win
 {88fa0308-d29d-498a-8080-3f5430d1df3f} parameter:/Intensity
 {07189d0b-63ec-4250-b504-25cd5cfb5d8e} parameter:/Pitch
 {d5e76763-00b4-4d77-8234-da10a1d52b45} parameter:/Vowel

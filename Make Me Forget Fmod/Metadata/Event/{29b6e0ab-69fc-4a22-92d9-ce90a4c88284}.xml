@@ -72,6 +72,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{2e1914c2-6620-49c4-9110-ed8a6cb5cb36}">
+		<property name="volume">
+			<value>-1</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{149e00be-bdcd-4245-89a7-4a8d68bc6329}</destination>
 		</relationship>
@@ -96,6 +99,7 @@
 	<object class="MixerBusEffectChain" id="{149e00be-bdcd-4245-89a7-4a8d68bc6329}">
 		<relationship name="effects">
 			<destination>{c07b7162-c9e8-4515-8521-5e80712b25d6}</destination>
+			<destination>{5b394e59-a706-49ca-a586-969178d8786a}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{b20df3f9-c54f-494f-bd7e-e5bd7d69c5a3}" />
@@ -110,6 +114,14 @@
 	</object>
 	<object class="MixerBusFader" id="{82ecc600-5f50-484a-aadb-9588abd0881d}" />
 	<object class="MixerBusFader" id="{c07b7162-c9e8-4515-8521-5e80712b25d6}" />
+	<object class="ProxyEffect" id="{5b394e59-a706-49ca-a586-969178d8786a}">
+		<property name="inputFormat">
+			<value>0</value>
+		</property>
+		<relationship name="preset">
+			<destination>{003480ab-c506-48b4-9c55-6c4b4191b76e}</destination>
+		</relationship>
+	</object>
 	<object class="RandomizerModulator" id="{9be67347-9bbb-4f17-a9d9-0ac483292d98}">
 		<property name="nameOfPropertyBeingModulated">
 			<value>pitch</value>

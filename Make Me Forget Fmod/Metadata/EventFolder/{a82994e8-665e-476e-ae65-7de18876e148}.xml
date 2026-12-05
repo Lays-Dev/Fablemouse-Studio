@@ -5,7 +5,7 @@
 			<value>Puzzle</value>
 		</property>
 		<relationship name="folder">
-			<destination>{6de2630c-3834-44ea-b3b3-20094151ce4c}</destination>
+			<destination>{af9379e7-cae7-4684-8c53-312f6838d422}</destination>
 		</relationship>
 	</object>
 </objects>

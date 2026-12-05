@@ -96,6 +96,7 @@
 	<object class="MixerBusEffectChain" id="{13f9f9e2-e14a-45d9-a5c1-89e85f887e66}">
 		<relationship name="effects">
 			<destination>{c120190f-e063-468d-945e-2bb5eb25802e}</destination>
+			<destination>{7ba77113-5af8-4aaa-8b4a-0dd7d1015c76}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{5cd47c35-8c97-4f5d-8cc2-106a34e4a735}" />
@@ -111,6 +112,14 @@
 	</object>
 	<object class="MixerBusFader" id="{c2b24910-43ec-4f40-9215-dbe53530690f}" />
 	<object class="MixerBusFader" id="{c120190f-e063-468d-945e-2bb5eb25802e}" />
+	<object class="ProxyEffect" id="{7ba77113-5af8-4aaa-8b4a-0dd7d1015c76}">
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="preset">
+			<destination>{003480ab-c506-48b4-9c55-6c4b4191b76e}</destination>
+		</relationship>
+	</object>
 	<object class="RandomizerModulator" id="{7c7418de-7c1b-44cf-93c3-381956ff7c72}">
 		<property name="nameOfPropertyBeingModulated">
 			<value>pitch</value>

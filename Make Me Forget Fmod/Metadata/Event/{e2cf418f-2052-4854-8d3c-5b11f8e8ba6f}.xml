@@ -82,9 +82,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{ddbd68bc-1738-42ef-8333-d5899f6e29b3}">
-		<property name="volume">
-			<value>-8.5</value>
-		</property>
 		<relationship name="effectChain">
 			<destination>{3f768ba7-0016-4d2f-806b-981997760961}</destination>
 		</relationship>
@@ -139,6 +136,9 @@
 		</property>
 	</object>
 	<object class="EventMixerGroup" id="{f7244975-f850-40f6-a2ab-53125bfeaf21}">
+		<property name="volume">
+			<value>8</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -188,6 +188,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{3f768ba7-0016-4d2f-806b-981997760961}">
 		<relationship name="effects">
+			<destination>{4266bb76-7aef-4476-8e49-f7b85d7e0ed6}</destination>
 			<destination>{d244daec-b448-4727-a615-552e3ab78acb}</destination>
 			<destination>{bc7697aa-825f-406e-8b59-ef46a195ff05}</destination>
 		</relationship>
@@ -229,6 +230,11 @@
 		<relationship name="parameter">
 			<destination>{22d6d82a-2dee-4e8d-97bc-c4bd71d7632d}</destination>
 		</relationship>
+	</object>
+	<object class="CompressorEffect" id="{4266bb76-7aef-4476-8e49-f7b85d7e0ed6}">
+		<property name="threshold">
+			<value>-26</value>
+		</property>
 	</object>
 	<object class="MixerBusFader" id="{d244daec-b448-4727-a615-552e3ab78acb}" />
 	<object class="ProxyEffect" id="{bc7697aa-825f-406e-8b59-ef46a195ff05}">

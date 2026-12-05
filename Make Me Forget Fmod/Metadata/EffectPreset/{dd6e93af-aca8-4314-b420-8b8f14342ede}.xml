@@ -11,9 +11,5 @@
 			<destination>{281bf42b-70e5-4ff3-a0b4-98001e9498e0}</destination>
 		</relationship>
 	</object>
-	<object class="LoudnessMeter" id="{281bf42b-70e5-4ff3-a0b4-98001e9498e0}">
-		<property name="loudnessTarget">
-			<value>-24</value>
-		</property>
-	</object>
+	<object class="LoudnessMeter" id="{281bf42b-70e5-4ff3-a0b4-98001e9498e0}" />
 </objects>

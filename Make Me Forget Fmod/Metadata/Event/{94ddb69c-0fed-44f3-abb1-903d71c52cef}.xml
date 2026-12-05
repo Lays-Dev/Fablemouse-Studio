@@ -137,7 +137,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{7c8f07ff-ba9d-466b-b998-97d8aa9fbdde}">
 		<property name="volume">
-			<value>-1</value>
+			<value>3</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -187,6 +187,7 @@
 		<relationship name="effects">
 			<destination>{e2008ed4-30f0-409b-8ce3-fa9418aacaca}</destination>
 			<destination>{5ce9754e-06ff-4529-82b3-d37041336a49}</destination>
+			<destination>{fc3fef39-2ced-4679-a422-d8a025db0540}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{40d1b6c2-4e68-45d5-9f97-e1cafb148bf3}" />
@@ -218,7 +219,7 @@
 			<value>pitch</value>
 		</property>
 		<property name="amount">
-			<value>8.33333397</value>
+			<value>6.25</value>
 		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{b3e519e9-4d8d-4b6a-83c7-aff3bca36276}">
@@ -244,6 +245,7 @@
 			<destination>{5e63e4b6-827e-4f99-bad8-cb97141d9a18}</destination>
 		</relationship>
 	</object>
+	<object class="ObjectSpatialiserEffect" id="{fc3fef39-2ced-4679-a422-d8a025db0540}" />
 	<object class="AutomationPoint" id="{b0dbcf8a-a7c2-4223-8e2d-551ba8aa8fb4}">
 		<property name="position">
 			<value>0</value>

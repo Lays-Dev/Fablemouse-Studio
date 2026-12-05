@@ -92,13 +92,16 @@
 		<property name="length">
 			<value>81.346145124716557</value>
 		</property>
+		<relationship name="fadeInCurve">
+			<destination>{23091b4f-637b-4260-8489-b77b446cd8b7}</destination>
+		</relationship>
 		<relationship name="audioFile">
 			<destination>{68fe190e-b446-4510-a080-a9a7b080ba1e}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{a36fa8b0-d0c4-4a12-9b0f-273288a2436b}">
 		<property name="volume">
-			<value>-6</value>
+			<value>-12</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -121,6 +124,14 @@
 	</object>
 	<object class="MixerBusPanner" id="{3bb89dfa-5148-4a30-a3fc-a4d3efeba10d}" />
 	<object class="MixerBusFader" id="{2d73ecb1-1ec7-40fe-9dbe-93a33fe6f1f4}" />
+	<object class="FadeCurve" id="{23091b4f-637b-4260-8489-b77b446cd8b7}">
+		<relationship name="startPoint">
+			<destination>{e9601469-c95f-4e69-b930-80c28d64f36b}</destination>
+		</relationship>
+		<relationship name="endPoint">
+			<destination>{ad5dedb7-9493-4383-84bf-510c87792c5a}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusEffectChain" id="{12284832-c8e2-4abc-a5e0-9df17e285e39}">
 		<relationship name="effects">
 			<destination>{c9f52709-3618-4caf-a764-7bc7e9de20e6}</destination>
@@ -135,6 +146,25 @@
 		<relationship name="preset">
 			<destination>{dd6e93af-aca8-4314-b420-8b8f14342ede}</destination>
 		</relationship>
+	</object>
+	<object class="AutomationPoint" id="{e9601469-c95f-4e69-b930-80c28d64f36b}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.2547189</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{ad5dedb7-9493-4383-84bf-510c87792c5a}">
+		<property name="position">
+			<value>2</value>
+		</property>
+		<property name="value">
+			<value>1</value>
+		</property>
 	</object>
 	<object class="MixerBusFader" id="{c9f52709-3618-4caf-a764-7bc7e9de20e6}" />
 </objects>

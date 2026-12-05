@@ -345,10 +345,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/MX.bank
   Name: MX
   StudioPath: bank:/MX
-  lastModified: 639319189382059078
+  lastModified: 639320087646618784
   FileSizes:
   - Name: Desktop
-    Value: 6018208
+    Value: 6018432
   Exists: 1
 --- !u!114 &-5753558341070218264
 MonoBehaviour:
@@ -601,10 +601,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/UI.bank
   Name: UI
   StudioPath: bank:/UI
-  lastModified: 639301047522487829
+  lastModified: 639320087650394394
   FileSizes:
   - Name: Desktop
-    Value: 737888
+    Value: 1033216
   Exists: 1
 --- !u!114 &-4166526926571924959
 MonoBehaviour:
@@ -868,33 +868,6 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
---- !u!114 &-2023907523549237890
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/Mechanics/Puzzle/Puzzle win
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/Mechanics/Puzzle/Puzzle win
-  Guid:
-    Data1: -518947044
-    Data2: 1226470326
-    Data3: -13921110
-    Data4: -1968833124
-  Banks:
-  - {fileID: 9075975263135400520}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 1600
 --- !u!114 &-1978247910155681611
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -992,10 +965,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639319189382094182
+  lastModified: 639320087646057288
   FileSizes:
   - Name: Desktop
-    Value: 4856
+    Value: 4858
   Exists: 1
 --- !u!114 &-1591416996186504732
 MonoBehaviour:
@@ -1066,7 +1039,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/DX.bank
   Name: DX
   StudioPath: bank:/DX
-  lastModified: 639319189381892470
+  lastModified: 639310850188408610
   FileSizes:
   - Name: Desktop
     Value: 96928
@@ -1116,7 +1089,7 @@ MonoBehaviour:
   Banks:
   - {fileID: 9075975263135400520}
   IsStream: 1
-  Is3D: 0
+  Is3D: 1
   IsOneShot: 0
   Parameters: []
   MinDistance: 1
@@ -1291,8 +1264,6 @@ MonoBehaviour:
   - {fileID: -3655538166001758873}
   - {fileID: 7638460894051527235}
   - {fileID: -6074576734623500339}
-  - {fileID: -2023907523549237890}
-  - {fileID: 2173331752671702456}
   - {fileID: -3111992576291010279}
   - {fileID: 3187137032586539272}
   - {fileID: 1478292518094448146}
@@ -1324,7 +1295,6 @@ MonoBehaviour:
   - {fileID: 5595758655685907161}
   - {fileID: -5753558341070218264}
   - {fileID: -7245889921453178938}
-  - {fileID: 2019970310526581554}
   - {fileID: -4782570853086561698}
   - {fileID: -6558959790973667906}
   - {fileID: 2548624789906582768}
@@ -1339,6 +1309,9 @@ MonoBehaviour:
   - {fileID: 4104644337405330021}
   - {fileID: -423938425650906460}
   - {fileID: 6741769083817350849}
+  - {fileID: 1570513263681369600}
+  - {fileID: 6160537445544652259}
+  - {fileID: 2106798404428340340}
   EditorParameters:
   - {fileID: -6271384713201620439}
   - {fileID: -964243594239254545}
@@ -1347,7 +1320,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1677977758873701624}
   cacheVersion: 131861
-  cacheTime: 639319189382797805
+  cacheTime: 639320087650394394
   SerializableEventsDict:
   - key: event:/DX/PC/Lona Talking
     index: 0
@@ -1365,101 +1338,101 @@ MonoBehaviour:
     index: 6
   - key: event:/SFX/ENV/CL Fence
     index: 7
-  - key: event:/SFX/Mechanics/Puzzle/Puzzle win
-    index: 8
-  - key: event:/SFX/Mechanics/Puzzle/Puzzle select
-    index: 9
   - key: event:/SFX/Mechanics/Ground impact
-    index: 10
+    index: 8
   - key: event:/SFX/NPC/Movment/FootstepsNpc
-    index: 11
+    index: 9
   - key: event:/AMB/Globals/Town AMB
-    index: 12
+    index: 10
   - key: event:/SFX/Mechanics/Fish eggs/Hatching/Click 2
-    index: 13
+    index: 11
   - key: event:/SFX/Player/Yell
-    index: 14
+    index: 12
   - key: event:/SFX/Mechanics/Bugs/Bug hiss
-    index: 15
+    index: 13
   - key: event:/SFX/ENV/Car/Outside/OCDoor Close
-    index: 16
+    index: 14
   - key: event:/SFX/ENV/Bird sounds
-    index: 17
+    index: 15
   - key: event:/SFX/Mechanics/Branches/Branch swing&hit
-    index: 18
+    index: 16
   - key: event:/SFX/Player/JumpP
-    index: 19
+    index: 17
   - key: event:/SFX/NPC/Jason/YJason Talking
-    index: 20
+    index: 18
   - key: event:/SFX/Mechanics/Pumpkin/Carving
-    index: 21
+    index: 19
   - key: event:/SFX/ENV/Car/Outside/OCar Start
-    index: 22
+    index: 20
   - key: event:/SFX/Mechanics/Bugs/Stone drop
-    index: 23
+    index: 21
   - key: event:/SFX/Mechanics/Fish eggs/Hatching/Click 1
-    index: 24
+    index: 22
   - key: event:/AMB/Globals/Forest night AMB
-    index: 25
+    index: 23
   - key: event:/AMB/Globals/Heavy winds Forest
-    index: 26
+    index: 24
   - key: event:/SFX/Mechanics/Fish eggs/Chirp FB
-    index: 27
+    index: 25
   - key: event:/SFX/Mechanics/Branches/Move branches loop
-    index: 28
+    index: 26
   - key: event:/SFX/Mechanics/Bugs/Stone lift
-    index: 29
+    index: 27
   - key: event:/AMB/Globals/Forest wind and birds AMB
-    index: 30
+    index: 28
   - key: event:/SFX/Mechanics/Pumpkin/Retry
-    index: 31
+    index: 29
   - key: event:/SFX/Player/FootstepsP
-    index: 32
+    index: 30
   - key: event:/SFX/ENV/Car/Outside/OCar EngineLoop
-    index: 33
+    index: 31
   - key: event:/SFX/Mechanics/Branches/Move branches
-    index: 34
+    index: 32
   - key: event:/SFX/Mechanics/Fish eggs/Hungry FB
-    index: 35
+    index: 33
   - key: event:/SFX/ENV/Car/Inside/ICDoor Close
-    index: 36
+    index: 34
   - key: event:/SFX/Mechanics/Dialog Bubble
-    index: 37
+    index: 35
   - key: event:/SFX/ENV/Car/Inside/ICar Stop
-    index: 38
+    index: 36
   - key: event:/SFX/ENV/Car/Outside/OCDoor Open
-    index: 39
+    index: 37
   - key: event:/SFX/Mechanics/Bugs/Splat
-    index: 40
-  - key: event:/SFX/Mechanics/Puzzle/Puzzle start
-    index: 41
+    index: 38
   - key: event:/SFX/NPC/Movment/LandNPC
-    index: 42
+    index: 39
   - key: event:/SFX/ENV/Car/Inside/ICDoor Open
-    index: 43
+    index: 40
   - key: event:/SFX/ENV/Metal Gate
-    index: 44
+    index: 41
   - key: event:/AMB/Globals/Forest AMB
-    index: 45
+    index: 42
   - key: event:/SFX/Mechanics/Bugs/Bugs crawling loop
-    index: 46
+    index: 43
   - key: event:/SFX/ENV/Car/Inside/ICar Start
-    index: 47
+    index: 44
   - key: event:/SFX/Player/LandP
-    index: 48
+    index: 45
   - key: event:/SFX/ENV/Car/Inside/ICar EngineLoop
-    index: 49
+    index: 46
   - key: event:/SFX/Mechanics/Pumpkin/Shave
-    index: 50
+    index: 47
   - key: event:/UI/Front end/select/Young/UI Forward
-    index: 51
+    index: 48
   - key: event:/UI/Front end/select/Young/UI Select
-    index: 52
+    index: 49
   - key: event:/UI/Front end/select/Young/UI Back
-    index: 53
+    index: 50
   - key: event:/DX/PC/Lona Talking AC
-    index: 54
+    index: 51
   - key: event:/MX/Exploration/Forest BGM
+    index: 52
+  - key: event:/UI/Puzzle/Puzzle win
+    index: 53
+  - key: event:/UI/Puzzle/Puzzle select
+    index: 54
+  - key: event:/UI/Puzzle/Puzzle start
     index: 55
 --- !u!114 &390353217541192869
 MonoBehaviour:
@@ -1681,6 +1654,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 114515
+--- !u!114 &1570513263681369600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/Puzzle/Puzzle win
+  m_EditorClassIdentifier: 
+  Path: event:/UI/Puzzle/Puzzle win
+  Guid:
+    Data1: -518947044
+    Data2: 1226470326
+    Data3: -13921110
+    Data4: -1968833124
+  Banks:
+  - {fileID: 9075975263135400520}
+  - {fileID: -4187624749759144571}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1600
 --- !u!114 &1606604404390846324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1758,33 +1759,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1741
---- !u!114 &2019970310526581554
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/Mechanics/Puzzle/Puzzle start
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/Mechanics/Puzzle/Puzzle start
-  Guid:
-    Data1: -1551137841
-    Data2: 1330984728
-    Data3: 1742725035
-    Data4: -187494383
-  Banks:
-  - {fileID: 9075975263135400520}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 1600
 --- !u!114 &2048706438493364564
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1809,6 +1783,34 @@ MonoBehaviour:
   IsGlobal: 1
   Labels: []
   Exists: 1
+--- !u!114 &2106798404428340340
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/Puzzle/Puzzle start
+  m_EditorClassIdentifier: 
+  Path: event:/UI/Puzzle/Puzzle start
+  Guid:
+    Data1: -1551137841
+    Data2: 1330984728
+    Data3: 1742725035
+    Data4: -187494383
+  Banks:
+  - {fileID: 9075975263135400520}
+  - {fileID: -4187624749759144571}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1600
 --- !u!114 &2106969964197055127
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1863,33 +1865,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 202
---- !u!114 &2173331752671702456
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/Mechanics/Puzzle/Puzzle select
-  m_EditorClassIdentifier: 
-  Path: event:/SFX/Mechanics/Puzzle/Puzzle select
-  Guid:
-    Data1: 598155549
-    Data2: 1275830164
-    Data3: 42277781
-    Data4: 1945209458
-  Banks:
-  - {fileID: 9075975263135400520}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 0
 --- !u!114 &2548624789906582768
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2073,7 +2048,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639319189382084185
+  lastModified: 639320087646037091
   FileSizes:
   - Name: Desktop
     Value: 7048
@@ -2542,6 +2517,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &6160537445544652259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/Puzzle/Puzzle select
+  m_EditorClassIdentifier: 
+  Path: event:/UI/Puzzle/Puzzle select
+  Guid:
+    Data1: 598155549
+    Data2: 1275830164
+    Data3: 42277781
+    Data4: 1945209458
+  Banks:
+  - {fileID: 9075975263135400520}
+  - {fileID: -4187624749759144571}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &6310454503981422592
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2977,8 +2980,8 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639319189382797805
+  lastModified: 639320087649908971
   FileSizes:
   - Name: Desktop
-    Value: 11992928
+    Value: 11993888
   Exists: 1
