@@ -626,6 +626,7 @@ MonoBehaviour:
     Data4: -76973240
   Banks:
   - {fileID: -4187624749759144571}
+  - {fileID: 9075975263135400520}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -965,10 +966,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639320087646057288
+  lastModified: 639320104185849403
   FileSizes:
   - Name: Desktop
-    Value: 4858
+    Value: 4824
   Exists: 1
 --- !u!114 &-1591416996186504732
 MonoBehaviour:
@@ -1320,7 +1321,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1677977758873701624}
   cacheVersion: 131861
-  cacheTime: 639320087650394394
+  cacheTime: 639320104188834925
   SerializableEventsDict:
   - key: event:/DX/PC/Lona Talking
     index: 0
@@ -1537,6 +1538,7 @@ MonoBehaviour:
     Data4: 294027419
   Banks:
   - {fileID: -4187624749759144571}
+  - {fileID: 9075975263135400520}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -1673,8 +1675,8 @@ MonoBehaviour:
     Data3: -13921110
     Data4: -1968833124
   Banks:
-  - {fileID: 9075975263135400520}
   - {fileID: -4187624749759144571}
+  - {fileID: 9075975263135400520}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -1802,8 +1804,8 @@ MonoBehaviour:
     Data3: 1742725035
     Data4: -187494383
   Banks:
-  - {fileID: 9075975263135400520}
   - {fileID: -4187624749759144571}
+  - {fileID: 9075975263135400520}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -2048,7 +2050,7 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639320087646037091
+  lastModified: 639320104185844369
   FileSizes:
   - Name: Desktop
     Value: 7048
@@ -2174,6 +2176,7 @@ MonoBehaviour:
     Data4: -1697676151
   Banks:
   - {fileID: -4187624749759144571}
+  - {fileID: 9075975263135400520}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -2536,8 +2539,8 @@ MonoBehaviour:
     Data3: 42277781
     Data4: 1945209458
   Banks:
-  - {fileID: 9075975263135400520}
   - {fileID: -4187624749759144571}
+  - {fileID: 9075975263135400520}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -2980,8 +2983,8 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639320087649908971
+  lastModified: 639320104188834925
   FileSizes:
   - Name: Desktop
-    Value: 11993888
+    Value: 12730912
   Exists: 1
