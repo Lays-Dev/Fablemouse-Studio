@@ -1,19 +1,9 @@
 fileFormatVersion: 2
-guid: 4e4aee3fa07a9c9449a8fb97fd4d0796
+guid: ce2eea6079e45ea4b91f704ddb1bc699
 ModelImporter:
   serializedVersion: 24000
   internalIDToNameTable: []
-  externalObjects:
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: standardSurface1
-    second: {fileID: 2100000, guid: 94c5415dea26edb4281a22055506b48b, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: standardSurface2
-    second: {fileID: 2100000, guid: 94c5415dea26edb4281a22055506b48b, type: 2}
+  externalObjects: {}
   materials:
     materialImportMode: 2
     materialName: 0

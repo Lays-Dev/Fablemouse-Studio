@@ -4,102 +4,67 @@ using Yarn.Unity;
 
 public class InteractableDialogue : MonoBehaviour
 {
-    // Yarn dialogue nodes this character can start.
     [SerializeField] private string[] _dialogueNodes;
 
     private bool _playerInRange;
     private int _currentDialogueIndex = 0;
-
     private InputAction _interactAction;
     private InputAction _continueAction;
     private DialogueRunner _dialogueRunner;
+    private PlayerMovement _player;
+    private bool _frozeByMe;   // only unfreeze if WE froze her (proximity dialogue doesnt freeze)
 
-    // Finds the Dialogue Runner and the player's input actions.
     private void Awake()
     {
         _dialogueRunner = FindFirstObjectByType<DialogueRunner>();
-
-        if (_dialogueRunner == null)
-        {
-            Debug.LogError("Scene needs a Dialogue Runner.");
-        }
+        if (_dialogueRunner == null) Debug.LogError("Scene needs a Dialogue Runner.");
+        else _dialogueRunner.onDialogueComplete.AddListener(OnDialogueComplete);
 
         PlayerInput playerInput = FindFirstObjectByType<PlayerInput>();
+        if (playerInput == null) { Debug.LogError("Scene needs a PlayerInput component."); return; }
 
-        if (playerInput == null)
-        {
-            Debug.LogError("Scene needs a PlayerInput component.");
-            return;
-        }
-
+        _player = playerInput.GetComponent<PlayerMovement>();
         _continueAction = playerInput.actions["ContinueDialogue"];
         _interactAction = playerInput.actions["Interact"];
-
-        if (_continueAction == null)
-        {
-            Debug.LogError("PlayerInput needs a ContinueDialogue action.");
-        }
+        if (_continueAction == null) Debug.LogError("PlayerInput needs a ContinueDialogue action.");
     }
 
-    // Checks for interaction and dialogue continuation.
     private void Update()
     {
-        if (_dialogueRunner == null)
-        {
-            return;
-        }
+        if (_dialogueRunner == null || Time.timeScale == 0f) return;   // nothing while paused
 
-        // E starts dialogue when the player is nearby.
-        if (_playerInRange &&
-            _interactAction != null &&
-            _interactAction.WasPressedThisFrame() &&
-            !_dialogueRunner.IsDialogueRunning)
-        {
+        // E to talk
+        if (_playerInRange && _interactAction != null && _interactAction.WasPressedThisFrame() && !_dialogueRunner.IsDialogueRunning)
             StartCurrentDialogue();
-        }
 
-        // Space advances dialogue regardless of interaction range.
-        if (_continueAction != null &&
-            _continueAction.WasPressedThisFrame() &&
-            _dialogueRunner.IsDialogueRunning)
-        {
+        // space = next line. every NPC runs this so if lines skip, this is why
+        if (_continueAction != null && _continueAction.WasPressedThisFrame() && _dialogueRunner.IsDialogueRunning)
             _dialogueRunner.RequestNextLine();
-        }
     }
 
-    // Starts the current dialogue node.
     private void StartCurrentDialogue()
     {
-        if (_dialogueNodes == null || _dialogueNodes.Length == 0)
-        {
-            Debug.LogWarning($"{gameObject.name} has no dialogue nodes assigned.");
-            return;
-        }
+        if (_dialogueNodes == null || _dialogueNodes.Length == 0) { Debug.LogWarning($"{gameObject.name} has no dialogue nodes assigned."); return; }
+
+        if (_player != null && !_frozeByMe) { _player.FreezePlayer(); _frozeByMe = true; }
 
         _dialogueRunner.StartDialogue(_dialogueNodes[_currentDialogueIndex]);
-
-        // Advances to the next node for future interactions.
-        if (_currentDialogueIndex < _dialogueNodes.Length - 1)
-        {
-            _currentDialogueIndex++;
-        }
+        if (_currentDialogueIndex < _dialogueNodes.Length - 1) _currentDialogueIndex++;
     }
 
-    // Detects when the player enters interaction range.
-    private void OnTriggerEnter(Collider other)
+    private void OnDialogueComplete()
     {
-        if (other.CompareTag("Player"))
-        {
-            _playerInRange = true;
-        }
+        if (!_frozeByMe) return;
+        _frozeByMe = false;
+        if (_player != null) _player.UnfreezePlayer();
     }
 
-    // Detects when the player leaves interaction range.
-    private void OnTriggerExit(Collider other)
+    private void OnTriggerEnter(Collider other) { if (other.CompareTag("Player")) _playerInRange = true; }
+    private void OnTriggerExit(Collider other) { if (other.CompareTag("Player")) _playerInRange = false; }
+
+    private void OnDestroy()
     {
-        if (other.CompareTag("Player"))
-        {
-            _playerInRange = false;
-        }
+        if (_dialogueRunner != null) _dialogueRunner.onDialogueComplete.RemoveListener(OnDialogueComplete);
+        if (_frozeByMe && _player != null) _player.UnfreezePlayer();   // dont leave her stuck
     }
 }

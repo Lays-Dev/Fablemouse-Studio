@@ -41,6 +41,10 @@ public class PlayerMovement : MonoBehaviour
     private bool _playerFrozen;
     public bool IsFrozen => _playerFrozen;
 
+    // How many things currently want the player frozen (dialogue, minigame, etc.).
+    // She only unfreezes when this gets back to 0.
+    private int _freezeCount;
+
     private RigidbodyConstraints _originalConstraints;
 
     private readonly ContactPoint[] _contacts = new ContactPoint[32];
@@ -78,18 +82,24 @@ public class PlayerMovement : MonoBehaviour
 
     public void FreezePlayer()
     {
-        if (_playerFrozen)
+        _freezeCount++;
+
+        // Already frozen by something else, just count this one.
+        if (_freezeCount > 1)
             return;
 
         _playerFrozen = true;
         _jumpRequested = false;
         _footstepTimer = 0f;
 
-        // Stop all movement.
-        _rigidbody.linearVelocity = Vector3.zero;
-        _rigidbody.angularVelocity = Vector3.zero;
+        // Stop all movement (kinematic bodies can't have velocity set).
+        if (!_rigidbody.isKinematic)
+        {
+            _rigidbody.linearVelocity = Vector3.zero;
+            _rigidbody.angularVelocity = Vector3.zero;
+        }
 
-        // Freeze movement during dialogue.
+        // Freeze movement during dialogue/minigames.
         _originalConstraints = _rigidbody.constraints;
         _rigidbody.constraints =
             _originalConstraints | RigidbodyConstraints.FreezePosition;
@@ -99,13 +109,22 @@ public class PlayerMovement : MonoBehaviour
 
     public void UnfreezePlayer()
     {
-        if (!_playerFrozen)
+        if (_freezeCount == 0)
+            return;
+
+        _freezeCount--;
+
+        // Something else still wants her frozen.
+        if (_freezeCount > 0)
             return;
 
         _rigidbody.constraints = _originalConstraints;
 
-        _rigidbody.linearVelocity = Vector3.zero;
-        _rigidbody.angularVelocity = Vector3.zero;
+        if (!_rigidbody.isKinematic)
+        {
+            _rigidbody.linearVelocity = Vector3.zero;
+            _rigidbody.angularVelocity = Vector3.zero;
+        }
 
         _playerFrozen = false;
 
@@ -342,4 +361,3 @@ public class PlayerMovement : MonoBehaviour
         _steepSurfaceNormal = Vector3.zero;
     }
 }
-

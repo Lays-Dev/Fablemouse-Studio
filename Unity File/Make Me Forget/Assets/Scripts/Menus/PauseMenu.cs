@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.InputSystem;
@@ -12,15 +13,12 @@ public class PauseMenu : MonoBehaviour
     public Behaviour[] scriptsToDisable;
 
     private bool isPaused = false;
+    private readonly List<Behaviour> turnedOff = new List<Behaviour>();   // only the ones WE turned off
 
-    private void Start()
-    {
-        pausePanel.SetActive(false);
-    }
+    private void Start() { pausePanel.SetActive(false); }
 
     private void Update()
     {
-        // escape = pause / unpause
         if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             if (isPaused) Resume();
@@ -31,38 +29,34 @@ public class PauseMenu : MonoBehaviour
     // freeze!!
     public void Pause()
     {
+        if (isPaused) return;
         isPaused = true;
         pausePanel.SetActive(true);
         Time.timeScale = 0f;
 
-        // no sneaky E presses while paused
+        // no sneaky E presses while paused. skip ones already off (minigame/cutscene) so resume doesnt turn them back on
+        turnedOff.Clear();
         foreach (var script in scriptsToDisable)
-            if (script != null) script.enabled = false;
+            if (script != null && script.enabled) { script.enabled = false; turnedOff.Add(script); }
     }
 
-    // ok back to the game
     public void Resume()
     {
+        if (!isPaused) return;
         isPaused = false;
         pausePanel.SetActive(false);
         Time.timeScale = 1f;
 
-        foreach (var script in scriptsToDisable)
+        foreach (var script in turnedOff)
             if (script != null) script.enabled = true;
+        turnedOff.Clear();
     }
-    // Save the current game progress.
     public void SaveGame()
     {
-        if (GameSaveManager.Instance != null)
-        {
-            GameSaveManager.Instance.SaveGame();
-            Debug.Log("Game saved successfully!");
-        }
-        else
-        {
-            Debug.LogWarning("GameSaveManager not found!");
-        }
+        if (GameSaveManager.Instance != null) { GameSaveManager.Instance.SaveGame(); Debug.Log("Game saved successfully!"); }
+        else Debug.LogWarning("GameSaveManager not found!");
     }
+
     // bye back to the menu (unfreeze first or the menu's frozen too lol)
     public void GoToMainMenu()
     {
@@ -70,7 +64,7 @@ public class PauseMenu : MonoBehaviour
         SceneManager.LoadScene(mainMenuScene);
     }
 
-    // rage quit (closes the real build, stops Play mode in the editor)
+    // rage quit 
     public void QuitGame()
     {
 #if UNITY_EDITOR
