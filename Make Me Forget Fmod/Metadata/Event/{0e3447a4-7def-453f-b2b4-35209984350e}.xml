@@ -27,7 +27,6 @@
 		</relationship>
 		<relationship name="groupTracks">
 			<destination>{eda23337-365c-459f-a570-85e56ec41c8c}</destination>
-			<destination>{6eff266a-c0fe-4f25-baf0-6e152994bf62}</destination>
 		</relationship>
 		<relationship name="timeline">
 			<destination>{5aa31dab-5a16-4652-af8f-03ff29818786}</destination>
@@ -71,15 +70,6 @@
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{fb0fe513-a141-4583-a6df-5d96b3a84574}</destination>
-		</relationship>
-	</object>
-	<object class="GroupTrack" id="{6eff266a-c0fe-4f25-baf0-6e152994bf62}">
-		<relationship name="modules">
-			<destination>{59ae3400-e4be-48f7-b060-b4f4f9cc6566}</destination>
-			<destination>{e2709c0e-15a9-4bbc-be03-bb47e4a6a7ab}</destination>
-		</relationship>
-		<relationship name="mixerGroup">
-			<destination>{7d30e661-3a82-44a0-9b5a-5dd69b5e6f2c}</destination>
 		</relationship>
 	</object>
 	<object class="Timeline" id="{5aa31dab-5a16-4652-af8f-03ff29818786}">
@@ -144,7 +134,6 @@
 		<property name="delayType">
 			<value>0</value>
 		</property>
-		<property name="name" />
 		<property name="volume">
 			<value>-4</value>
 		</property>
@@ -180,39 +169,6 @@
 		</relationship>
 		<relationship name="panner">
 			<destination>{faedbe99-2716-41cf-bb00-7b9e5b32eca6}</destination>
-		</relationship>
-		<relationship name="output">
-			<destination>{9f8800bd-8bc2-47f6-b507-8c88569df834}</destination>
-		</relationship>
-	</object>
-	<object class="TransitionSourceSound" id="{59ae3400-e4be-48f7-b060-b4f4f9cc6566}">
-		<property name="length">
-			<value>0</value>
-		</property>
-	</object>
-	<object class="TransitionDestinationSound" id="{e2709c0e-15a9-4bbc-be03-bb47e4a6a7ab}">
-		<property name="start">
-			<value>0.02</value>
-		</property>
-		<property name="length">
-			<value>0</value>
-		</property>
-	</object>
-	<object class="EventMixerGroup" id="{7d30e661-3a82-44a0-9b5a-5dd69b5e6f2c}">
-		<property name="volume">
-			<value>3</value>
-		</property>
-		<property name="overridingInputFormat">
-			<value>1</value>
-		</property>
-		<property name="name">
-			<value>Audio 2</value>
-		</property>
-		<relationship name="effectChain">
-			<destination>{feabc3e4-8069-45dd-b5c7-5c833fe7bfdd}</destination>
-		</relationship>
-		<relationship name="panner">
-			<destination>{8ed7a045-261b-4ade-b8a4-fdbebe2f8b52}</destination>
 		</relationship>
 		<relationship name="output">
 			<destination>{9f8800bd-8bc2-47f6-b507-8c88569df834}</destination>
@@ -327,13 +283,6 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{faedbe99-2716-41cf-bb00-7b9e5b32eca6}" />
-	<object class="MixerBusEffectChain" id="{feabc3e4-8069-45dd-b5c7-5c833fe7bfdd}">
-		<relationship name="effects">
-			<destination>{a67d453d-b3ef-41e4-8f8e-1aa0b15ce239}</destination>
-			<destination>{b95c50b5-29f1-4728-af0d-44a975d2818e}</destination>
-		</relationship>
-	</object>
-	<object class="MixerBusPanner" id="{8ed7a045-261b-4ade-b8a4-fdbebe2f8b52}" />
 	<object class="TransitionTimeline" id="{1680af79-d244-45e2-bc96-39477abf75d2}">
 		<property name="length">
 			<value>0.02</value>
@@ -343,8 +292,6 @@
 			<destination>{27635f98-ab95-498e-9a74-c2626fc507ff}</destination>
 			<destination>{b47db9ea-de61-434a-9e6c-6ddfb9d5e17c}</destination>
 			<destination>{080fdf40-70c9-44be-a704-4dd397489b16}</destination>
-			<destination>{59ae3400-e4be-48f7-b060-b4f4f9cc6566}</destination>
-			<destination>{e2709c0e-15a9-4bbc-be03-bb47e4a6a7ab}</destination>
 		</relationship>
 	</object>
 	<object class="LimiterEffect" id="{cb86aa9e-4b46-414c-b4d3-7e66e4df2e90}">
@@ -408,27 +355,7 @@
 			<destination>{8f6f9f4d-f7b0-4ac6-abab-0e28649f71c5}</destination>
 		</relationship>
 	</object>
-	<object class="MixerBusFader" id="{a67d453d-b3ef-41e4-8f8e-1aa0b15ce239}" />
-	<object class="PannerEffect" id="{b95c50b5-29f1-4728-af0d-44a975d2818e}">
-		<property name="stereoPan">
-			<value>20</value>
-		</property>
-		<relationship name="modulators">
-			<destination>{685d6630-ec36-4c9e-8fea-56fd87bd9d1c}</destination>
-		</relationship>
-	</object>
 	<object class="LFOModulator" id="{8f6f9f4d-f7b0-4ac6-abab-0e28649f71c5}">
-		<property name="nameOfPropertyBeingModulated">
-			<value>stereoPan</value>
-		</property>
-		<property name="rate">
-			<value>2.20000005</value>
-		</property>
-		<property name="depth">
-			<value>42</value>
-		</property>
-	</object>
-	<object class="LFOModulator" id="{685d6630-ec36-4c9e-8fea-56fd87bd9d1c}">
 		<property name="nameOfPropertyBeingModulated">
 			<value>stereoPan</value>
 		</property>

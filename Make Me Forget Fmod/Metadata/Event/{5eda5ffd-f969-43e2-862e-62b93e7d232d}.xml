@@ -131,7 +131,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{d799366f-c5d5-4214-b5e8-347efcbc2a14}">
 		<property name="volume">
-			<value>6</value>
+			<value>9</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -162,7 +162,7 @@
 	</object>
 	<object class="TransitionMarker" id="{d095efc4-a966-4921-a477-e1b4dcf8581f}">
 		<property name="position">
-			<value>8</value>
+			<value>9</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{870b19c6-8cf5-4632-b03d-263fd403cccc}</destination>
