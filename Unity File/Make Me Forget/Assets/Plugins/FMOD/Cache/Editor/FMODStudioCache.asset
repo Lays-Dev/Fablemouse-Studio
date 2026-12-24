@@ -506,7 +506,7 @@ MonoBehaviour:
   - {fileID: -4407317509060412783}
   MinDistance: 1
   MaxDistance: 20
-  Length: 188124
+  Length: 368124
 --- !u!114 &-4782570853086561698
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -661,7 +661,7 @@ MonoBehaviour:
   - {fileID: 1104476065841324815}
   MinDistance: 1
   MaxDistance: 20
-  Length: 284046
+  Length: 567046
 --- !u!114 &-3698589403644319499
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -966,10 +966,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639320104185849403
+  lastModified: 639336551460561463
   FileSizes:
   - Name: Desktop
-    Value: 4824
+    Value: 4864
   Exists: 1
 --- !u!114 &-1591416996186504732
 MonoBehaviour:
@@ -1313,6 +1313,7 @@ MonoBehaviour:
   - {fileID: 1570513263681369600}
   - {fileID: 6160537445544652259}
   - {fileID: 2106798404428340340}
+  - {fileID: 1766512505676426050}
   EditorParameters:
   - {fileID: -6271384713201620439}
   - {fileID: -964243594239254545}
@@ -1321,7 +1322,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -1677977758873701624}
   cacheVersion: 131861
-  cacheTime: 639320104188834925
+  cacheTime: 639336832841181288
   SerializableEventsDict:
   - key: event:/DX/PC/Lona Talking
     index: 0
@@ -1435,6 +1436,8 @@ MonoBehaviour:
     index: 54
   - key: event:/UI/Puzzle/Puzzle start
     index: 55
+  - key: event:/SFX/ENV/Car/Car honks
+    index: 56
 --- !u!114 &390353217541192869
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1655,7 +1658,7 @@ MonoBehaviour:
   - {fileID: -6191167859820559496}
   MinDistance: 1
   MaxDistance: 20
-  Length: 114515
+  Length: 228315
 --- !u!114 &1570513263681369600
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1761,6 +1764,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1741
+--- !u!114 &1766512505676426050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/ENV/Car/Car honks
+  m_EditorClassIdentifier: 
+  Path: event:/SFX/ENV/Car/Car honks
+  Guid:
+    Data1: -1546349864
+    Data2: 1111216051
+    Data3: 1322291328
+    Data4: 487053789
+  Banks:
+  - {fileID: 9075975263135400520}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &2048706438493364564
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1922,7 +1952,7 @@ MonoBehaviour:
   - {fileID: 4366815142764842842}
   MinDistance: 1
   MaxDistance: 20
-  Length: 90240
+  Length: 175240
 --- !u!114 &2987241630909845034
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2050,10 +2080,10 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639320104185844369
+  lastModified: 639336551460535809
   FileSizes:
   - Name: Desktop
-    Value: 7048
+    Value: 6752
   Exists: 1
 --- !u!114 &3289533716004978989
 MonoBehaviour:
@@ -2363,7 +2393,7 @@ MonoBehaviour:
   - {fileID: 1606604404390846324}
   MinDistance: 1
   MaxDistance: 20
-  Length: 142973
+  Length: 282973
 --- !u!114 &5522149239793390646
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2983,8 +3013,8 @@ MonoBehaviour:
   Path: ../../Make Me Forget Fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639320104188834925
+  lastModified: 639336832841181288
   FileSizes:
   - Name: Desktop
-    Value: 12730912
+    Value: 12757504
   Exists: 1
